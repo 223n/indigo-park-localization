@@ -43,7 +43,7 @@ jobs:
           persist-credentials: false
 
       - name: Nodeを用意
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # package.json の engines の下限に合わせる。
           # 依存（markdownlint-cli2 0.23）は 22 以上で動くが、22 は 2027 年 4 月で保守が終わるため 24 にしている
@@ -118,7 +118,7 @@ jobs:
         # zizmor-action はコンテナで動くため、セルフホストのランナーには Docker が要る。
         # advanced-security を切ると Code scanning へは送らず、指摘があればこのジョブが失敗する。
         # zizmor の版は固定する。版が上がると監査が増えて、変更していないのに落ちることがあるため
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           version: v1.30.1
           advanced-security: false
